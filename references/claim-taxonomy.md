@@ -1,4 +1,4 @@
-# Adversarial Bullshit Taxonomy
+# Adversarial Claim Taxonomy
 
 *Last Reviewed: 2026-11-27 | Review Cadence: Every 90 days (taxonomy is a perishable asset).*
 

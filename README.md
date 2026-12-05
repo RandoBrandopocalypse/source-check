@@ -12,7 +12,7 @@ Part of **keymaker**, a small portfolio of checkable agent-safety tools (see the
 ## 2-minute quickstart
 
 ```bash
-git clone <this repo> && cd source-check
+git clone https://github.com/RandoBrandopocalypse/source-check && cd source-check
 python3 scripts/source_lint.py self-test                        # helper self-test
 python3 scripts/source_lint.py lint --url https://wfinra.org/x   # look-alike official domain -> tier "unknown"
 python3 scripts/make_sample_contract.py --ttl 7d                 # fresh signed sample contract (+ local key in .source-check/, gitignored)

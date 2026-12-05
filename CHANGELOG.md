@@ -1,7 +1,7 @@
 # Changelog
 
-## v1.1.0 (unreleased, staged locally)
-- **Renamed:** `no-bullshit-goggles` is now `source-check`, part of the keymaker portfolio. Renamed with it: `goggles_lint.py` -> `source_lint.py`, `nbg_config.py` -> `source_check_config.py`, `goggles.config.yaml` -> `source-check.config.yaml`, contract format `nbg.handoff/1` -> `source-check.handoff/1` (schema `schemas/source-check.handoff.v1.schema.json`), env `NBG_HMAC_KEY` -> `SOURCE_CHECK_HMAC_KEY`, private folder `.nbg/` -> `.source-check/`. The sibling gate `action-gate` is now `virgil-gate`.
+## v1.1.0 (2026-11-29, tagged)
+- **Renamed:** The earlier working name is now `source-check`, part of the keymaker portfolio. Renamed with it: `goggles_lint.py` -> `source_lint.py`, `nbg_config.py` -> `source_check_config.py`, `goggles.config.yaml` -> `source-check.config.yaml`, contract format `nbg.handoff/1` -> `source-check.handoff/1` (schema `schemas/source-check.handoff.v1.schema.json`), env `NBG_HMAC_KEY` -> `SOURCE_CHECK_HMAC_KEY`, private folder `.nbg/` -> `.source-check/`. The sibling gate `action-gate` is now `virgil-gate`.
 - Skills layout: entry skills `one-front-door` (new), `source-check` (the checklist, moved from the root `SKILL.md`) and `virgil-gate` (new, calls the sibling gate) sit at the top of `skills/`; the ten helper skills moved to `skills/pack/`. New `demo.py`.
 - **Breaking:** `source-check.handoff/1` contracts are now signed with HMAC-SHA256 over the whole contract (`provenance.signature`); `bundle_sha256` and `--print-hash` are removed. The validator checks the JSON Schema, the signature, timezone-aware times (`verified_at < expires_at`), and the agent's real tool set, and prints one-line JSON errors.
 - The hard-coded expiring sample contract is replaced by `scripts/make_sample_contract.py --ttl 7d [--now ...]` and a dateless template (an everyday quote-approval example).

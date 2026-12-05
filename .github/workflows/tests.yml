@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: RandoBrandopocalypse/org-alignment
+          ref: 140b09bc7f5af7aa9fb574c15e4542803b17bbbd
           path: _siblings/org-alignment
       - uses: actions/setup-python@v5
         with:
@@ -24,7 +25,8 @@ jobs:
       - name: Quickstart works today (fresh signed sample)
         shell: bash
         run: |
-          export SOURCE_CHECK_HMAC_KEY="ci-only-key-$(python -c 'import secrets;print(secrets.token_hex(16))')"
+          CI_KEY_SUFFIX=$(python -c 'import secrets;print(secrets.token_hex(16))')
+          export SOURCE_CHECK_HMAC_KEY="ci-only-key-${CI_KEY_SUFFIX}"
           python scripts/make_sample_contract.py --ttl 7d
           python scripts/contract_validate.py contracts/sample.handoff.json --agent-tools read,compute
           python scripts/ledger_append.py --validate

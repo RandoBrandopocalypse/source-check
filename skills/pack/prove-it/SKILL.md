@@ -13,7 +13,7 @@ Unverified work has unknown correctness. Check the real thing directly.
 ## What counts as proof
 
 - A price: the live listing or the dealer's actual page, read now.
-- A paycheck, balance, or statement figure: the actual raw dump or document, with the exact line it came from.
+- A quoted price, invoice total, balance, or statement figure: the actual raw dump or document, with the exact line it came from.
 - A sent message or scheduled item: the item itself in the sent folder or calendar.
 - A bot's finished task: the output itself, inspected. Never the bot's report of it.
 - A fixed mistake: the same input that failed, now giving the right result.

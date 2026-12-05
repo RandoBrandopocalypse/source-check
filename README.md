@@ -7,8 +7,7 @@
 **Requires:** Python 3.10+ (standard library only) for the scripts; any agent that can read a skill file and fetch web pages for the skill.
 **Try it in 3 seconds:** `python3 demo.py` runs the whole loop offline (expectation, primary check, miss logged privately, draft next). Then see the quickstart below. Words you might not know: [GLOSSARY.md](GLOSSARY.md). Safety model and non-goals: [SAFETY.md](SAFETY.md). Shared tiers and rules: [SPEC.md](SPEC.md).
 
-Part of **keymaker**, a small portfolio of checkable agent-safety tools (see the RandoBrandopocalypse profile README).
-Formerly named `no-bullshit-goggles` (renamed in v1.1.0; see [CHANGELOG.md](CHANGELOG.md)).
+Part of **keymaker**, a small portfolio of checkable agent-safety tools (see the [RandoBrandopocalypse profile](https://github.com/RandoBrandopocalypse)).
 
 ## 2-minute quickstart
 

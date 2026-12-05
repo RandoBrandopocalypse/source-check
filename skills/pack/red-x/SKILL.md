@@ -36,7 +36,7 @@ Requires: nothing platform-specific. Shared rules: [`../../../SPEC.md`](../../..
 
 ## 4. Fix and prove it
 
-- Before fixing, name the situation that shows the mistake, with no answer written ahead. Auditor grades real work of that type after the fact.
+- Before fixing, name the situation that shows the mistake, with no answer written ahead. A checker grades real work of that type after the fact.
 - Fix the Red X, not the symptom.
 - Compare the fixed version against the current one on the same inputs. Try it on a small slice first, then everywhere.
 - Check the ripples. What else touches this part? Did the fix move the problem somewhere else?

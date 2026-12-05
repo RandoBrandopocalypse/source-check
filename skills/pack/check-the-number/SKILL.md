@@ -1,7 +1,7 @@
 ---
 name: check-the-number
 description: >-
-  Vet any figure (a price, a paycheck amount, a profit, a tax number, a deal, a
+  Vet any figure (a quoted price, an invoice total, a profit, a tax number, a deal, a
   percentage, a gap, or a coverage claim) before it reaches the owner or drives a
   decision. Use whenever a number matters.
 ---

@@ -65,7 +65,7 @@ tests/                   regression tests for every fixed finding
 ## Design principles
 
 1. **Measure, don't conclude:** helpers return `true | false | unknown`; a parser failure is never proof of cleanliness.
-2. **Write-protected intent (G0):** the question is locked before browsing; changing it needs the owner's approval.
+2. **Locked intent (G0):** the agent is told to write the question down before browsing and to ask the owner before changing it. This is an instruction, not code.
 3. **Signed, expiring hand-offs:** a verified rule leaves as a signed `source-check.handoff/1` contract; null fields force a `GAP` request downstream.
 4. **Claims, never brands:** rejected items target a verbatim, checkable sentence backed by an S0/S2 contradiction, never a name-calling verdict.
 

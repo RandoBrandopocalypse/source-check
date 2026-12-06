@@ -50,7 +50,7 @@ demo.py                  3-second offline demo of the loop
 SAFETY.md                threat model, non-goals, tool scoping
 SPEC.md                  canonical approval tiers (A0–A2), source tiers (S0–S5), claims spec (shared with org-alignment)
 GLOSSARY.md              terms
-source-check.config.yaml      read by the scripts (ledger path, visibility, caps)
+source-check.config.yaml read by the scripts (private ledger path, local snapshot folder)
 schemas/                 source-check.handoff/1 JSON Schema (signed contract)
 contracts/               sample contract template (no dates; generate with make_sample_contract.py)
 scripts/                 helpers listed above

@@ -5,7 +5,7 @@ description: >-
   source-check hand-off contract plus a request, and reports STAGED, GAP_REQUIRED or REFUSED.
   Never executes. Use after source-check has verified the rule and the owner wants a plan prepared.
 ---
-Requires: Python 3.10+ and a checkout of the `virgil-gate` repo (standard library only). Approval rules: [`../../SPEC.md`](../../SPEC.md).
+Requires: Python 3.12+ and a checkout of the `virgil-gate` repo (standard library only). Approval rules: [`../../SPEC.md`](../../SPEC.md).
 
 # virgil-gate (entry skill)
 

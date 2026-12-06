@@ -1,6 +1,6 @@
 ---
 name: source-check
-description: "Adversarial epistemic firewall and provenance-gated verification protocol. Locks user intent into immutable slots, filters sources by incentive and primary artifacts, prevents multi-hop drift, emits typed execution contracts, and routes verified falsehoods to an append-only ledger. Explicit invocation only."
+description: "A G0-G7 research checklist for checking a claim about making money, saving money, or automating a decision against primary sources before anyone acts on it. Comes with helper scripts: a source-tier and affiliate hint, a quote-on-page check, signed hand-off contracts, and a private local ledger for rejected claims. The checklist is instructions for the agent; only the scripts are code. Explicit invocation only."
 disable-model-invocation: true
 ---
 <!-- `disable-model-invocation` is a non-standard key some agent harnesses use to mean "explicit invocation only"; other loaders ignore it. -->
@@ -14,15 +14,13 @@ assumption is about to hand you a way to make money, save money, or automate
 decisions—and you need to verify mechanism, cost, and seat safety before
 committing capital or attention.
 
-Source Check does not make you a schemer. It makes sure you are never the exit
-liquidity.
+The goal is to avoid being the exit liquidity: the person left holding the risk
+when a "real" opportunity turns out to be paid for by you.
 
 ## Core Stance
 
-1. **Individual Sovereignty vs. Asymmetric Liability:** Individuals have the
-   inalienable right to inspect, verify, and execute lucrative mechanics.
-   Entities operating without human-level moral liability bear the full burden
-   of proof.
+1. **The seller carries the burden of proof:** a vendor, bot, or page making a
+   claim has to show the evidence. You do not have to disprove it.
 2. **Claim != Evidence; Repetition != Corroboration:** Ten articles agreeing
    are usually one press release with nine reprints.
 3. **Mechanism Over Story:** Every opportunity has a causal mechanism or a
@@ -47,7 +45,7 @@ liquidity.
 
 ## Sequential Gates (Run in Order — Never Skip)
 
-### G0 — SLOT LOCK & PRE-MORTEM (Write-Protected)
+### G0 — SLOT LOCK & PRE-MORTEM (Locked)
 Before fetching external sources, decompose the user's ask into closed, typed
 slots:
 - `objective`: exact outcome sought
@@ -57,8 +55,9 @@ slots:
 - `pre_mortem`: "If this fails for the user, it will be because ___"
 - `decision_or_die`: concrete decision this research unlocks
 
-**Write Barrier:** `G0` is immutable during traversal. The agent cannot edit `G0`.
-Any scope expansion requires emitting a diff and halting for the owner's approval.
+**Write Barrier:** Do not edit `G0` while researching. If the scope needs to
+grow, write the proposed change as a diff and stop for the owner's approval.
+This is an instruction to the agent; no script checks it.
 
 ### G1 — SURFACE MAP & DETERMINISTIC LINT
 Run `python3 scripts/source_lint.py lint --url <URL> [--entity-domain <domain>] [--outbound-file links.txt]` on each candidate source *before* reading prose:
@@ -103,7 +102,7 @@ line.
 - **Two Lanes:**
   - `contract` lane: must directly advance a `G0` slot.
   - `prospect` lane: explicitly sandboxed for exploratory tangents (capped at
-    4 hops). Cannot feed `G7` unless promoted via a owner-approved
+    4 hops). Must not feed `G7` unless promoted via a owner-approved
     `G0` amendment.
 - **Typed Hop Edges:** Every hop must emit `[SUPPORTS | EXTENDS | TANGENT | REPLACES]`
   and pass the **Return-Path Test** (shortest path back to `G0`).

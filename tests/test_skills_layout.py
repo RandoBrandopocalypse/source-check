@@ -9,7 +9,7 @@ from _util import REPO
 SKILLS = REPO / "skills"
 ENTRY = {"one-front-door", "source-check", "virgil-gate"}
 PACK = {"check-the-number", "check-then-ask", "claim-before-build", "look-before-you-ask",
-        "no-page-no-proof", "prove-it", "pstack-gate", "show-your-work"}
+        "no-page-no-proof", "prove-it", "pstack-gate", "red-x", "show-your-work"}
 LINK = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
 TICK = re.compile(r"`(skills/[^`\s]+)`")
 

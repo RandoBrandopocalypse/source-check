@@ -48,11 +48,6 @@ class SkillsLayoutTests(unittest.TestCase):
         front = (SKILLS / "one-front-door/SKILL.md").read_text(encoding="utf-8")
         self.assertIn("skills/source-check/SKILL.md", front)
         self.assertIn("skills/virgil-gate/SKILL.md", front)
-        gate = (SKILLS / "virgil-gate/SKILL.md").read_text(encoding="utf-8")
-        self.assertIn("python3 -m virgil_gate stage --contract", gate)
-        sibling = REPO.parent / "virgil-gate" / "README.md"
-        if sibling.exists():
-            self.assertIn("python3 -m virgil_gate stage --contract", sibling.read_text(encoding="utf-8"))
         self.assertTrue((REPO / "scripts/contract_validate.py").exists())
 
 

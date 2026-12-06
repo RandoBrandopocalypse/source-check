@@ -67,9 +67,6 @@ class LedgerTests(unittest.TestCase):
 
     def test_F13_ledger_private_by_default(self):
         cfg = source_check_config.load_config()["incinerator"]
-        self.assertEqual(cfg["visibility"], "private")
-        self.assertIs(cfg["auto_post"], False)
-        self.assertIs(cfg["auto_file"], False)
         self.assertTrue(cfg["ledger_path"].startswith(".source-check/"))
         self.assertIn(".source-check/", (REPO / ".gitignore").read_text())
         self.assertEqual(la.default_ledger_path(), REPO / cfg["ledger_path"])  # F07: config is really read

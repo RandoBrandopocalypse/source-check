@@ -50,7 +50,7 @@ demo.py                  3-second offline demo of the loop
 SAFETY.md                threat model, non-goals, tool scoping
 SPEC.md                  canonical approval tiers (A0–A2), source tiers (S0–S5), claims spec (shared with org-alignment)
 GLOSSARY.md              terms
-source-check.config.yaml      read by the scripts (ledger path, visibility, caps)
+source-check.config.yaml read by the scripts (private ledger path, local snapshot folder)
 schemas/                 source-check.handoff/1 JSON Schema (signed contract)
 contracts/               sample contract template (no dates; generate with make_sample_contract.py)
 scripts/                 helpers listed above
@@ -65,7 +65,7 @@ tests/                   regression tests for every fixed finding
 ## Design principles
 
 1. **Measure, don't conclude:** helpers return `true | false | unknown`; a parser failure is never proof of cleanliness.
-2. **Write-protected intent (G0):** the question is locked before browsing; changing it needs the owner's approval.
+2. **Locked intent (G0):** the agent is told to write the question down before browsing and to ask the owner before changing it. This is an instruction, not code.
 3. **Signed, expiring hand-offs:** a verified rule leaves as a signed `source-check.handoff/1` contract; null fields force a `GAP` request downstream.
 4. **Claims, never brands:** rejected items target a verbatim, checkable sentence backed by an S0/S2 contradiction, never a name-calling verdict.
 

@@ -25,7 +25,7 @@ If the draft FAILs:
 1. Do not send it.
 2. Name the exact root cause (for example "assumed compatibility without checking the vendor's docs").
 3. Switch method: do not retry the same prompt or search. Use a different verification path (the primary doc, running the code locally, an independent source).
-4. Re-run the gate. Stop after **2 refires**. If a fact still cannot be verified, say plainly what is verified and what is not.
+4. Re-run the gate. Stop after **2 refires**. If a fact is still unverified, say plainly what is verified and what is not.
 
 ## 3. Stage the lesson as a draft (never self-edit)
 When a refire catches a real, repeatable mistake class:

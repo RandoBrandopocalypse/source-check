@@ -1,39 +1,9 @@
-# Source Check v1.0 Configuration
-
-version: "1.1.0"
-
-gates:
-  min_independent_primary_sources: 3
-  max_consecutive_non_support_hops: 2
-  max_prospect_lane_hops: 4
-  escalating_reanchor_depths: [1, 2, 3, 5]
-  cap_s1_only_at: "CONDITIONAL"
-
-handoff:
-  schema_version: "source-check.handoff/1"
-  default_ttl_hours: 168            # 7 days default expiry on verified rules
-  require_human_ack_on_irreversible: true
-  allowed_capabilities: ["read", "compute", "stage"]
+# Source Check configuration. Every key here is read by a script in scripts/
+# (tests/test_config_keys.py fails otherwise). Checklist rules live in
+# skills/source-check/SKILL.md and references/, not here.
 
 incinerator:
-  # off | ask | on
-  mode: "ask"
-  # private is the only supported value: the Incinerator is a local audit log
-  # and nothing in it leaves this machine.
-  visibility: "private"
-  # hard ceiling on B2+ items surfaced per session
-  burn_cap: 3
-  # append-only event log
+  # append-only private event log (ledger_append.py)
   ledger_path: ".source-check/private/burn-ledger.tsv"   # gitignored
-  # local snapshot fallback directory when public archives block fetch
+  # local snapshot folder when public archives block a fetch (source_lint.py snapshot)
   local_archive_dir: ".source-check/private/archives"   # gitignored; self-attested evidence
-  # require public archive URL OR local SHA-256 snapshot before B1+ emission
-  require_snapshot: true
-  # never post; Burn Cards are private notes for the owner
-  auto_post: false
-  # never file, report or send anything to any outside party
-  auto_file: false
-
-taxonomy:
-  review_interval_days: 90
-  last_reviewed: "2026-11-27"

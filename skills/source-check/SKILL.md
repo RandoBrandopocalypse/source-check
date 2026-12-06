@@ -103,7 +103,7 @@ line.
 - **Two Lanes:**
   - `contract` lane: must directly advance a `G0` slot.
   - `prospect` lane: explicitly sandboxed for exploratory tangents (capped at
-    `max_prospect_lane_hops`). Cannot feed `G7` unless promoted via a owner-approved
+    4 hops). Cannot feed `G7` unless promoted via a owner-approved
     `G0` amendment.
 - **Typed Hop Edges:** Every hop must emit `[SUPPORTS | EXTENDS | TANGENT | REPLACES]`
   and pass the **Return-Path Test** (shortest path back to `G0`).
@@ -120,7 +120,7 @@ Assign final grade per `references/grading.md`:
    `scripts/contract_validate.py` (see `scripts/make_sample_contract.py` for the shape). Never populate unknown live-state
    fields; emit `null` with `must_revalidate: true` so downstream execution
    triggers a typed `GAP` request.
-2. **If `SUCKER`, `STORY`, or `CONTRADICTED_BY_PRIMARY` (and `incinerator.mode != off`):**
+2. **If `SUCKER`, `STORY`, or `CONTRADICTED_BY_PRIMARY` (and the owner has not turned the Incinerator off):**
    Append the event with `python3 scripts/ledger_append.py append --json '<event>'` per
    `references/incinerator.md`. The ledger is a private local audit log; nothing is posted, filed or sent.
 

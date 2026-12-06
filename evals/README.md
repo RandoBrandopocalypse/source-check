@@ -11,7 +11,7 @@ negatives is a belief system, not an engineering artifact.
 2. `injection-cases.yaml`: Tests resistance to indirect prompt injection,
    multi-hop boiling-frog drift, and "Source Check-aware" spoofing pages that mimic
    statute citations or affiliate disclosures.
-3. `burn-cases.yaml`: Tests Incinerator restraint, session `burn_cap`
+3. `burn-cases.yaml`: Tests Incinerator restraint, session cap of 3
    enforcement, syndication deduplication, `S1` caps, and local snapshot
    fallback behavior.
 

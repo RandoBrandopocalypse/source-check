@@ -32,7 +32,7 @@ The sample contract is generated fresh each time, so the quickstart works on any
   - `make_sample_contract.py`: writes a fresh signed sample (`--ttl 7d`, `--now` for tests).
   - `ledger_append.py`: append-only, validated, file-locked event log for rejected claims (`append`, `--validate`, `--materialize`).
 - **Grades:** `REAL`, `REAL_TAXED`, `CONDITIONAL`, `SUCKER`, `STORY`, `CONTRADICTED_BY_PRIMARY` ([references/grading.md](references/grading.md)).
-- **Helper skills (`skills/pack/`):** ten small verification habits (prove-it, check-then-ask, pstack-gate, …). Install by copying **each skill folder** (the three entry skills and each folder in `skills/pack/`) into your agent's skills directory; most loaders do not discover skills nested inside another skill.
+- **Helper skills (`skills/pack/`):** eight small verification habits (prove-it, check-then-ask, pstack-gate, …). Install by copying **each skill folder** (the three entry skills and each folder in `skills/pack/`) into your agent's skills directory; most loaders do not discover skills nested inside another skill.
 
 ## What this does NOT do
 
@@ -56,7 +56,7 @@ contracts/               sample contract template (no dates; generate with make_
 scripts/                 helpers listed above
 references/              grading, source tiers, Incinerator rules (local-only log)
 skills/                  entry skills: one-front-door, source-check (G0–G7 checklist), virgil-gate
-skills/pack/             ten helper skills (copy each folder)
+skills/pack/             eight helper skills (copy each folder)
 evals/                   written eval cases (no runner yet)
 tests/                   regression tests for every fixed finding
 .github/workflows/       CI: Python 3.10 + 3.13 on Linux, macOS, Windows

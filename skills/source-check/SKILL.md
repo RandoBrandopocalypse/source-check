@@ -5,7 +5,7 @@ disable-model-invocation: true
 ---
 <!-- `disable-model-invocation` is a non-standard key some agent harnesses use to mean "explicit invocation only"; other loaders ignore it. -->
 
-Requires: an agent that can fetch web pages and run Python 3.10+. Safety model: [`SAFETY.md`](../../SAFETY.md). Tiers: [`SPEC.md`](../../SPEC.md). Run every command below from the source-check repo root; `references/`, `scripts/` and `schemas/` paths are relative to it.
+Requires: an agent that can fetch web pages and run Python 3.12+. Safety model: [`SAFETY.md`](../../SAFETY.md). Tiers: [`SPEC.md`](../../SPEC.md). Run every command below from the source-check repo root; `references/`, `scripts/` and `schemas/` paths are relative to it.
 
 # Source Check (v1.1)
 

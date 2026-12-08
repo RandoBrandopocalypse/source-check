@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Raised the minimum Python to 3.12, matching virgil-gate (Python 3.10 reached end of life Oct 1, 2026). `tests/test_python_floor.py` fails if the README, skills, code docstrings or CI matrix name a different minimum than `PYTHON_FLOOR` in that test.
+
 ## v1.1.0 (2026-11-29, tagged)
 - **Renamed:** The earlier working name is now `source-check`, part of the keymaker portfolio. Renamed with it: `goggles_lint.py` -> `source_lint.py`, `nbg_config.py` -> `source_check_config.py`, `goggles.config.yaml` -> `source-check.config.yaml`, contract format `nbg.handoff/1` -> `source-check.handoff/1` (schema `schemas/source-check.handoff.v1.schema.json`), env `NBG_HMAC_KEY` -> `SOURCE_CHECK_HMAC_KEY`, private folder `.nbg/` -> `.source-check/`. The sibling gate `action-gate` is now `virgil-gate`.
 - Skills layout: entry skills `one-front-door` (new), `source-check` (the checklist, moved from the root `SKILL.md`) and `virgil-gate` (new, calls the sibling gate) sit at the top of `skills/`; the ten helper skills moved to `skills/pack/`. New `demo.py`.

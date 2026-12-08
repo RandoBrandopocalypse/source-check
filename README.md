@@ -4,7 +4,7 @@
 
 **What it is:** a research checklist (an agent skill) plus small Python helpers that help an AI agent check any factual claim an agent is about to act on against primary sources before anyone acts on it.
 **Who it's for:** people who run AI agents and want them to say "verified", "unverified" or "contradicted" with receipts instead of repeating a sales page.
-**Requires:** Python 3.10+ (standard library only) for the scripts; any agent that can read a skill file and fetch web pages for the skill.
+**Requires:** Python 3.12+ (standard library only) for the scripts; any agent that can read a skill file and fetch web pages for the skill.
 **Try it in 3 seconds:** `python3 demo.py` runs the whole loop offline (expectation, primary check, miss logged privately, draft next). Then see the quickstart below. Words you might not know: [GLOSSARY.md](GLOSSARY.md). Safety model and non-goals: [SAFETY.md](SAFETY.md). Shared tiers and rules: [SPEC.md](SPEC.md).
 
 Part of **keymaker**, a small portfolio of checkable agent-safety tools (see the [RandoBrandopocalypse profile](https://github.com/RandoBrandopocalypse)).
@@ -59,7 +59,7 @@ skills/                  entry skills: one-front-door, source-check (G0–G7 che
 skills/pack/             nine helper skills (copy each folder)
 evals/                   written eval cases (no runner yet)
 tests/                   regression tests for every fixed finding
-.github/workflows/       CI: Python 3.10 + 3.13 on Linux, macOS, Windows
+.github/workflows/       CI: Python 3.12 + 3.13 on Linux, macOS, Windows
 ```
 
 ## Design principles

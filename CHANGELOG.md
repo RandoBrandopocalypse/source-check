@@ -2,6 +2,8 @@
 
 ## Unreleased
 - Raised the minimum Python to 3.12, matching virgil-gate (Python 3.10 reached end of life Oct 1, 2026). `tests/test_python_floor.py` fails if the README, skills, code docstrings or CI matrix name a different minimum than `PYTHON_FLOOR` in that test.
+- Skills: PR #10 merged prove-it, no-page-no-proof, and check-the-number into `k2-prove-it-before-you-say-it`, and do-it-dont-hand-it-back, look-before-you-ask, and follow-through into `k5-do-it-yourself-then-finish-it`. The v1.1.0 changelog name look-before-you-ask is `k5-do-it-yourself-then-finish-it`.
+- Skills: k2 and k5 are each one skill. Merge notes (Merges lines, part pickers, old-name maps, and the private Part D note) are removed. k2 evidence labels are VERIFIED, INFERRED, UNKNOWN, and STALE. Confirmed, Off, and Inconclusive stay number-check verdicts. `tests/test_skills_layout.py` fails on a `Merges:` line or a merge-scaffold heading in `skills/**/SKILL.md`.
 
 ## v1.1.0 (2026-11-29, tagged)
 - **Renamed:** The earlier working name is now `source-check`, part of the keymaker portfolio. Renamed with it: `goggles_lint.py` -> `source_lint.py`, `nbg_config.py` -> `source_check_config.py`, `goggles.config.yaml` -> `source-check.config.yaml`, contract format `nbg.handoff/1` -> `source-check.handoff/1` (schema `schemas/source-check.handoff.v1.schema.json`), env `NBG_HMAC_KEY` -> `SOURCE_CHECK_HMAC_KEY`, private folder `.nbg/` -> `.source-check/`. The sibling gate `action-gate` is now `virgil-gate`.

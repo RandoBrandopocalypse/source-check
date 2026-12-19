@@ -71,4 +71,4 @@ tests/                   regression tests for every fixed finding
 
 Credits: inspired by Andrej Karpathy's emphasis on clarity and Lauren Tan's pstack verification-first loop; no affiliation is claimed (see [references/lineage.md](references/lineage.md)).
 
-License: MIT (see LICENSE). Changes: [CHANGELOG.md](CHANGELOG.md). Security reports: [SECURITY.md](SECURITY.md).
+License: MIT (see LICENSE). Changes: [CHANGELOG.md](CHANGELOG.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY.md).
